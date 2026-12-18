@@ -1,0 +1,16 @@
+{
+  "name": "amf-feoc-carbon-balance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible AMF–Fe-OC evidence analysis and static interactive report",
+  "scripts": {
+    "analyze": "node skills/amf-feoc-carbon-balance/scripts/analyze_evidence.mjs data docs/assets/results.json",
+    "validate:report": "node skills/amf-feoc-carbon-balance/scripts/validate_report.mjs docs docs/assets/results.json",
+    "check": "node --check docs/assets/app.js && node --check skills/amf-feoc-carbon-balance/scripts/analyze_evidence.mjs && node --check skills/amf-feoc-carbon-balance/scripts/validate_report.mjs",
+    "verify": "npm run analyze && npm run validate:report && npm run check"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

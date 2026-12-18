@@ -1,0 +1,8 @@
+# Local browser profiles, screenshots, and scratch downloads
+work/
+
+# Local OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+

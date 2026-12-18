@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AMF–Fe-OC 碳平衡证据图谱、情景计算器与实验矩阵。">
+    <meta name="theme-color" content="#173f37">
+    <title>AMF–Fe-OC 碳平衡实验室</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <a class="brand" href="#overview" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">Fe</span>
+        <span>
+          <strong>碳平衡实验室</strong>
+          <small>AMF × Fe-OC</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#mechanism">机制</a>
+        <a href="#evidence">证据</a>
+        <a href="#methods">方法</a>
+        <a href="#lab">实验台</a>
+        <a href="#report">报告</a>
+      </nav>
+      <a class="header-cta" href="#lab">打开实验台</a>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="overview">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span>从文献框架到可执行实验</div>
+          <h1>把“Fe-OC 增加”<br><em>放回净碳平衡</em>里</h1>
+          <p class="hero-lead">
+            AMF 同时推动新碳形成、矿物保护和碳损失。本报告将附件中的研究构想转成可审计的证据表、情景账本、表征优先级与取样矩阵，并明确区分文献值、设计评分和假设。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#lab">计算净碳平衡</a>
+            <a class="button button-secondary" href="#evidence">查看证据图谱</a>
+          </div>
+          <p class="provenance"><span class="live-dot"></span> 数据来自附件文档的结构化提取；所有数字基准均标记为“待全文核验”。</p>
+        </div>
+
+        <div class="hero-visual" aria-label="AMF 介导的 Fe-OC 形成与损失概念示意">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <svg class="hero-svg" viewBox="0 0 520 520" role="img" aria-labelledby="hero-title hero-desc">
+            <title id="hero-title">AMF–Fe-OC 碳循环示意</title>
+            <desc id="hero-desc">植物碳经菌丝输入反应性铁矿物，形成 Fe-OC；激发效应、铁还原和淋溶则把碳释放回损失端。</desc>
+            <defs>
+              <linearGradient id="rootGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#eb7a55"/>
+                <stop offset="1" stop-color="#c34d35"/>
+              </linearGradient>
+              <linearGradient id="soilGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#356c83"/>
+                <stop offset="1" stop-color="#1f4a54"/>
+              </linearGradient>
+            </defs>
+            <path class="hero-ground" d="M46 326C124 299 180 311 246 324C315 338 391 302 478 319L478 466C375 488 296 463 218 470C142 477 93 461 46 451Z"/>
+            <path class="hero-root root-main" d="M257 424C255 346 250 256 266 169"/>
+            <path class="hero-root" d="M255 369C214 339 192 306 176 267"/>
+            <path class="hero-root" d="M252 315C304 283 327 248 337 211"/>
+            <path class="hero-root" d="M255 399C295 367 325 345 356 327"/>
+            <path class="hero-root" d="M252 341C222 362 192 379 158 390"/>
+            <g class="hyphae">
+              <path d="M176 267C139 239 113 237 84 213"/>
+              <path d="M84 213C72 241 55 254 37 257"/>
+              <path d="M84 213C101 186 113 170 146 158"/>
+              <path d="M337 211C366 191 390 198 414 177"/>
+              <path d="M414 177C426 206 457 222 478 222"/>
+              <path d="M356 327C391 300 412 299 446 284"/>
+              <path d="M158 390C131 407 112 428 87 435"/>
+            </g>
+            <g class="mineral mineral-a">
+              <circle cx="111" cy="158" r="34"/>
+              <circle cx="111" cy="158" r="17"/>
+            </g>
+            <g class="mineral mineral-b">
+              <circle cx="447" cy="285" r="38"/>
+              <circle cx="447" cy="285" r="19"/>
+            </g>
+            <g class="bud">
+              <circle cx="453" cy="155" r="7"/>
+              <circle cx="470" cy="143" r="5"/>
+              <circle cx="446" cy="138" r="4"/>
+            </g>
+            <g class="c-loss">
+              <path d="M354 367C376 352 397 354 419 371"/>
+              <path d="M367 390C387 376 405 379 426 391"/>
+              <path d="M134 441C151 426 172 430 190 445"/>
+            </g>
+            <g class="microbes">
+              <circle cx="217" cy="412" r="6"/>
+              <circle cx="230" cy="422" r="4"/>
+              <circle cx="297" cy="407" r="5"/>
+              <circle cx="309" cy="418" r="3"/>
+            </g>
+            <text x="111" y="105" text-anchor="middle">新碳</text>
+            <text x="447" y="343" text-anchor="middle">矿物保护</text>
+            <text x="358" y="433" text-anchor="middle">CO₂ / 淋溶</text>
+          </svg>
+          <div class="float-note note-source">
+            <span class="note-index">01</span>
+            <span><strong>菌丝输入</strong><small>光合碳与分泌物</small></span>
+          </div>
+          <div class="float-note note-gain">
+            <span class="note-index plus">+</span>
+            <span><strong>Fe-OC 形成</strong><small>吸附 / 共沉淀</small></span>
+          </div>
+          <div class="float-note note-loss">
+            <span class="note-index minus">−</span>
+            <span><strong>再释放</strong><small>激发 / 还原 / 淋溶</small></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-strip section-shell" aria-label="报告核心数字">
+        <article>
+          <span class="metric-label">文献记录</span>
+          <strong id="kpiEvidence">—</strong>
+          <small>条，覆盖 <span id="kpiJournals">—</span> 种期刊</small>
+        </article>
+        <article>
+          <span class="metric-label">直接 AMF–Fe-OC 证据</span>
+          <strong id="kpiDirect">—</strong>
+          <small>占全部记录的 <span id="kpiDirectShare">—</span></small>
+        </article>
+        <article>
+          <span class="metric-label">默认实验规模</span>
+          <strong id="kpiUnits">—</strong>
+          <small>核心单元 <span id="kpiCore">—</span> + 哨兵对照 <span id="kpiSentinel">—</span></small>
+        </article>
+        <article>
+          <span class="metric-label">待核验文献基准</span>
+          <strong id="kpiWarnings">—</strong>
+          <small>发布前应核对 DOI 与全文</small>
+        </article>
+      </section>
+
+      <section class="content-section section-shell" id="mechanism">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">01 · 核心判断</span>
+            <h2>Fe-OC 是过程结果，不是净固碳的同义词</h2>
+          </div>
+          <p>模型把“形成—保护—释放”拆成带符号的碳账。任何单项增加，都必须与激发效应、铁还原和淋溶同时核算。</p>
+        </div>
+
+        <div class="pathway-grid">
+          <article class="path-card gain-card">
+            <div class="path-top"><span class="path-sign">+</span><span class="path-tag">形成</span></div>
+            <h3>新碳进入 Fe-OC</h3>
+            <p>植物光合碳经根外菌丝分泌物与残体进入土壤，与反应性铁氧化物吸附或共沉淀。</p>
+            <div class="path-chain"><span>¹³CO₂</span><i>→</i><span>菌丝碳</span><i>→</i><span>Fe-OC</span></div>
+          </article>
+          <article class="path-card gain-card">
+            <div class="path-top"><span class="path-sign">+</span><span class="path-tag">保护</span></div>
+            <h3>物理与化学共同稳定</h3>
+            <p>团聚体、黏粒、铁矿物与有机质形成复合体，降低微生物可及性；但不等于永久封存。</p>
+            <div class="path-chain"><span>菌丝网络</span><i>→</i><span>团聚体</span><i>→</i><span>MAOC</span></div>
+          </article>
+          <article class="path-card loss-card">
+            <div class="path-top"><span class="path-sign">−</span><span class="path-tag">损失</span></div>
+            <h3>激发效应与再矿化</h3>
+            <p>菌丝际微生物可能加速原有 SOC 分解，使新形成的 Fe-OC 与老碳损失并存。</p>
+            <div class="path-chain"><span>不稳定碳</span><i>→</i><span>激发</span><i>→</i><span>CO₂</span></div>
+          </article>
+          <article class="path-card loss-card">
+            <div class="path-top"><span class="path-sign">−</span><span class="path-tag">释放</span></div>
+            <h3>还原溶解与碳输出</h3>
+            <p>低氧、淹水或干湿交替促进 Fe(III) 还原，使 Fe-OC 释放并进一步矿化或淋溶。</p>
+            <div class="path-chain"><span>Fe(III)</span><i>→</i><span>Fe(II)</span><i>→</i><span>释放</span></div>
+          </article>
+        </div>
+
+        <div class="balance-equation" aria-label="净碳平衡公式">
+          <div class="equation-label">碳账恒等式</div>
+          <div class="equation-row">
+            <span class="eq-item gain">新 Fe-OC</span>
+            <span class="eq-op">+</span>
+            <span class="eq-item gain">矿物保护</span>
+            <span class="eq-op">−</span>
+            <span class="eq-item loss">激发损失</span>
+            <span class="eq-op">−</span>
+            <span class="eq-item loss">还原释放</span>
+            <span class="eq-op">−</span>
+            <span class="eq-item loss">淋溶输出</span>
+            <span class="eq-op">=</span>
+            <span class="eq-result">净碳平衡</span>
+          </div>
+          <p>铁结合比例提高，只能证明形成端增强；只有当净平衡为正且质量平衡闭合时，才支持“净固存”。</p>
+        </div>
+
+        <div class="question-grid">
+          <article><span>Q1</span><h3>同时发生吗？</h3><p>AMF 是否同时促进新 Fe-OC 形成与老 Fe-OC 释放？</p></article>
+          <article><span>Q2</span><h3>谁在主导？</h3><p>净固存由新碳形成、矿物保护，还是损失受抑主导？</p></article>
+          <article><span>Q3</span><h3>总量也增加吗？</h3><p>Fe-OC 增加是否伴随 MAOC 或总 SOC 的净增加？</p></article>
+          <article><span>Q4</span><h3>哪里出现阈值？</h3><p>群落功能、铁相变与氧化还原中，哪个贡献最大？</p></article>
+        </div>
+      </section>
+
+      <section class="content-section alt-surface" id="evidence">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">02 · 证据图谱</span>
+              <h2>先看证据类型，再读数字大小</h2>
+            </div>
+            <p>附件中的 18 条记录跨概念、机制、方法、AMF 研究和全球估算。百分比、浓度、库存与年通量不在同一尺度，不能合并成排行榜。</p>
+          </div>
+
+          <div class="evidence-grid">
+            <article class="chart-panel">
+              <div class="panel-heading">
+                <div><span>研究证据类型</span><small>按主用途分组</small></div>
+                <span class="chart-unit">记录数</span>
+              </div>
+              <div id="scopeChart" class="scope-chart" role="img" aria-label="证据类型分布"></div>
+              <p class="panel-note">“直接 AMF 机制”只占一部分；Fe-OC 的方法、过程与全球背景是必要支撑，但不能替代 AMF 因果证据。</p>
+            </article>
+            <article class="chart-panel">
+              <div class="panel-heading">
+                <div><span>文献年份分布</span><small>附件所列参考记录</small></div>
+                <span class="chart-unit">篇数</span>
+              </div>
+              <div id="yearChart" class="year-chart" role="img" aria-label="文献年份分布"></div>
+              <p class="panel-note">2023–2025 年记录占主要部分，适合作为当前研究切口；引用前仍需补全 DOI 与全文核验。</p>
+            </article>
+          </div>
+
+          <div class="subsection-heading">
+            <div><h3>七个可追溯基准</h3><p>点击卡片查看分母、比较对象与不能怎样比较。</p></div>
+            <span class="status-label">来源：附件文档 · 待全文核验</span>
+          </div>
+          <div id="benchmarkGrid" class="benchmark-grid"></div>
+
+          <div class="table-card">
+            <div class="table-tools">
+              <div>
+                <h3>文献与可迁移用途</h3>
+                <p id="evidenceCount" aria-live="polite">显示全部记录</p>
+              </div>
+              <div class="toolbar">
+                <label>用途
+                  <select id="scopeFilter">
+                    <option value="all">全部</option>
+                    <option value="amf">直接 AMF / 矿物研究</option>
+                    <option value="mechanism">Fe-OC 机制 / 方法</option>
+                    <option value="global">全球估算</option>
+                  </select>
+                </label>
+                <label>检索
+                  <input id="evidenceSearch" type="search" placeholder="作者、期刊或关键词">
+                </label>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>记录</th>
+                    <th>主题</th>
+                    <th>为什么读 / 核心发现</th>
+                    <th>如何迁移到本项目</th>
+                  </tr>
+                </thead>
+                <tbody id="evidenceRows"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="methods">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">03 · 表征组合</span>
+            <h2>不是仪器越多越好，而是证据链不断裂</h2>
+          </div>
+          <p>优先级分数是可复算的设计判断：因果衔接 35%、信息增量 30%、可承受性 20%、可及性 15%。它不是文献效应量。</p>
+        </div>
+
+        <div class="method-controls" role="group" aria-label="按建议层级筛选表征方法">
+          <button class="filter-button is-active" type="button" data-tier="all" aria-pressed="true">全部方法</button>
+          <button class="filter-button" type="button" data-tier="必选基线" aria-pressed="false">必选基线</button>
+          <button class="filter-button" type="button" data-tier="主轴增强" aria-pressed="false">主轴增强</button>
+          <button class="filter-button" type="button" data-tier="机制深化" aria-pressed="false">机制深化</button>
+          <button class="filter-button" type="button" data-tier="旗舰证据" aria-pressed="false">旗舰证据</button>
+        </div>
+
+        <div class="method-layout">
+          <article class="method-chart-panel">
+            <div class="panel-heading">
+              <div><span>设计优先级</span><small>满分 5 · 可复算评分</small></div>
+              <span class="chart-unit">分数</span>
+            </div>
+            <div id="methodChart" class="method-chart" aria-live="polite"></div>
+            <div class="score-legend" aria-label="评分图例">
+              <span><i class="legend-dot causal"></i>因果衔接</span>
+              <span><i class="legend-dot info"></i>信息增量</span>
+              <span><i class="legend-dot feasibility"></i>可承受性 + 可及性</span>
+            </div>
+          </article>
+
+          <aside class="minimum-stack">
+            <div class="minimum-label">预算最低也要保留</div>
+            <ol>
+              <li><span>01</span><div><strong>同位素主线</strong><small>¹³C 标记 + 呼吸/淋溶质量平衡</small></div></li>
+              <li><span>02</span><div><strong>碳库分流</strong><small>POC / MAOM / Fe-OC / 非铁结合 MAOC</small></div></li>
+              <li><span>03</span><div><strong>铁与 AMF 状态</strong><small>FeR、Fe(II)/Fe(III)、侵染率、菌丝生物量</small></div></li>
+              <li><span>04</span><div><strong>净平衡而非单点含量</strong><small>形成、呼吸、淋溶和原有 SOC 激发同时入账</small></div></li>
+            </ol>
+            <div class="minimum-callout">
+              <span>最高信息增量</span>
+              <p>若只做少量代表样品，优先用 <strong>NanoSIMS + STXM-NEXAFS</strong> 验证真实共定位，再用 XAS/Mössbauer 解释铁相变。</p>
+            </div>
+          </aside>
+        </div>
+
+        <div id="methodDetails" class="method-details" aria-live="polite"></div>
+      </section>
+
+      <section class="content-section alt-lab" id="lab">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">04 · 交互实验台</span>
+              <h2>先算净平衡，再决定取多少样</h2>
+            </div>
+            <p>这里的碳账单位是“归一化通量”，用于探索情景；默认值和预设均为假设，不是实测数据。实验矩阵则直接由因子水平确定性计算。</p>
+          </div>
+
+          <article class="lab-card ledger-lab">
+            <div class="lab-heading">
+              <div>
+                <span class="lab-index">A</span>
+                <div><h3>净碳平衡情景计算器</h3><p>移动滑杆，观察形成端与损失端如何共同决定净结果。</p></div>
+              </div>
+              <span class="lab-badge">情景假设</span>
+            </div>
+
+            <div class="preset-row" role="group" aria-label="选择碳账预设情景">
+              <span>载入预设</span>
+              <div id="scenarioPresets"></div>
+              <button type="button" class="text-button" id="resetLedger">恢复默认</button>
+            </div>
+
+            <div class="ledger-layout">
+              <div class="ledger-controls">
+                <div class="control-group gain-group">
+                  <h4>形成端 <small>+</small></h4>
+                  <label class="slider-field">
+                    <span><strong>新 Fe-OC 形成</strong><output id="newFeocOut">30</output></span>
+                    <input id="newFeoc" type="range" min="0" max="80" step="1" value="30">
+                  </label>
+                  <label class="slider-field">
+                    <span><strong>其他矿物保护</strong><output id="protectedMaocOut">25</output></span>
+                    <input id="protectedMaoc" type="range" min="0" max="80" step="1" value="25">
+                  </label>
+                </div>
+                <div class="control-group loss-group">
+                  <h4>损失端 <small>−</small></h4>
+                  <label class="slider-field">
+                    <span><strong>激发效应</strong><output id="primingOut">22</output></span>
+                    <input id="priming" type="range" min="0" max="80" step="1" value="22">
+                  </label>
+                  <label class="slider-field">
+                    <span><strong>还原溶解</strong><output id="reductiveOut">18</output></span>
+                    <input id="reductive" type="range" min="0" max="80" step="1" value="18">
+                  </label>
+                  <label class="slider-field">
+                    <span><strong>淋溶输出</strong><output id="leachingOut">5</output></span>
+                    <input id="leaching" type="range" min="0" max="40" step="1" value="5">
+                  </label>
+                </div>
+              </div>
+
+              <div class="ledger-result" aria-live="polite">
+                <div class="result-orbit">
+                  <div class="result-core">
+                    <span>净碳平衡</span>
+                    <strong id="netResult">+10</strong>
+                    <small id="netVerdict">净固存情景</small>
+                  </div>
+                </div>
+                <div class="result-stats">
+                  <div><span>总形成</span><strong id="gainResult">55</strong></div>
+                  <div><span>总损失</span><strong id="lossResult">45</strong></div>
+                  <div><span>保留效率</span><strong id="efficiencyResult">18%</strong></div>
+                </div>
+                <div class="ledger-bars" id="ledgerBars" role="img" aria-label="形成与损失比例"></div>
+                <p class="equation-check" id="equationCheck">55 − 45 = 10</p>
+              </div>
+            </div>
+            <div class="lab-caveat">
+              <strong>怎样读：</strong>负净平衡并不表示 Fe-OC 没形成；它表示在所选时间边界内，损失超过了新增与保护。换成实测数据时，必须统一单位、时间边界和碳库边界。
+            </div>
+          </article>
+
+          <article class="lab-card planner-lab">
+            <div class="lab-heading">
+              <div>
+                <span class="lab-index">B</span>
+                <div><h3>双室实验矩阵与取样量</h3><p>2 个 AMF 水平 × 2 个磷水平 × 3 个氧化还原水平，加上可选哨兵对照。</p></div>
+              </div>
+              <span class="lab-badge">确定性计算</span>
+            </div>
+
+            <div class="planner-layout">
+              <div class="planner-inputs">
+                <label class="select-field">
+                  <span><strong>每处理生物学重复</strong><small>建议 5；可在 3–8 间探索</small></span>
+                  <select id="replicateCount">
+                    <option value="3">n = 3</option>
+                    <option value="4">n = 4</option>
+                    <option value="5" selected>n = 5</option>
+                    <option value="6">n = 6</option>
+                    <option value="7">n = 7</option>
+                    <option value="8">n = 8</option>
+                  </select>
+                </label>
+                <label class="select-field">
+                  <span><strong>破坏性取样时间点</strong><small>T0、小时级、天级、周级</small></span>
+                  <select id="timepointCount">
+                    <option value="3">3 个时间点</option>
+                    <option value="4" selected>4 个时间点</option>
+                  </select>
+                </label>
+                <fieldset class="sentinel-fieldset">
+                  <legend>加入哨兵对照</legend>
+                  <label><input type="checkbox" id="sentinelBarrier" checked> 菌丝屏障对照</label>
+                  <label><input type="checkbox" id="sentinelKilled" checked> 灭活菌丝对照</label>
+                  <label><input type="checkbox" id="sentinelBlank" checked> 空白铁矿物对照</label>
+                </fieldset>
+              </div>
+
+              <div class="planner-output" aria-live="polite">
+                <div class="unit-total">
+                  <span>所需双室单元</span>
+                  <strong id="unitTotal">300</strong>
+                  <small id="unitEquation">核心 240 + 哨兵 60</small>
+                </div>
+                <div class="unit-split">
+                  <div class="split-bar" id="unitBar" role="img" aria-label="核心与哨兵单元占比"></div>
+                  <div class="split-legend">
+                    <span><i class="core-dot"></i>核心因子 <strong id="coreUnits">240</strong></span>
+                    <span><i class="sentinel-dot"></i>哨兵对照 <strong id="sentinelUnits">60</strong></span>
+                  </div>
+                </div>
+                <button type="button" class="button button-primary full-button" id="downloadPlan">下载取样计划 CSV</button>
+                <p class="download-note">逐行列出处理、时间、重复、双室编号与建议取样层级。</p>
+              </div>
+            </div>
+
+            <div class="protocol-grid">
+              <article>
+                <span class="protocol-tier">全单元</span>
+                <h4>核心碳铁账</h4>
+                <p>植物/根系与菌丝生物量、根外菌丝长度、呼吸 δ¹³C、DOC 与淋溶、TOC、POC、MAOC、Fe-OC、FeR、Fe(II)/Fe(III)、pH。</p>
+              </article>
+              <article>
+                <span class="protocol-tier">代表子样</span>
+                <h4>机制加深</h4>
+                <p>¹³C-PLFA/SIP、FT-ICR-MS 或靶向分子、FTIR/NEXAFS、Mössbauer/Fe K-edge XAS；按形成–损失对比选取。</p>
+              </article>
+              <article>
+                <span class="protocol-tier">旗舰验证</span>
+                <h4>真实结合证据</h4>
+                <p>NanoSIMS + STXM-NEXAFS 检查 ¹³C 与 Fe 在亚微米尺度的共定位；只在少量极端对比样品上判断。</p>
+              </article>
+            </div>
+
+            <div class="planner-warning">
+              <strong>样本量提醒：</strong>n = 5 是平衡探索设计的起点，不等于已经证明每个交互都能达到 80% 检验力。正式实验前，应根据目标效应量、方差、区组结构和多重比较做功效模拟；破坏性取样意味着每个时间点需要独立单元。
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="report">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">05 · 质量门槛与结论</span>
+            <h2>让“看起来合理”变成“可以被反驳”</h2>
+          </div>
+          <p>研究方案的说服力来自边界清楚：什么测了、什么没测、哪些数字是文献值、哪些仍是假设，以及何时判定证据不足。</p>
+        </div>
+
+        <div class="report-grid">
+          <article class="report-card major-finding">
+            <span class="report-number">结论 01</span>
+            <h3>必须同时测“形成”和“损失”</h3>
+            <p>如果没有同位素质量平衡，就只能说明碳或 Fe-OC 的净存量变化，无法区分新碳稳定、老碳再分配和激发损失。</p>
+          </article>
+          <article class="report-card">
+            <span class="report-number">结论 02</span>
+            <h3>Fe-OC、MAOC、SOC 三层并列</h3>
+            <p>附件中的关键反例是反应性铁或 Fe-OC 增加时，MAOC 或总 SOC 可能没有净增加。报告必须并列呈现三层响应。</p>
+          </article>
+          <article class="report-card">
+            <span class="report-number">结论 03</span>
+            <h3>操作定义先于方法比较</h3>
+            <p>Fe-OC 和 GRSP 都依赖提取方案。CBD 条件、干燥方式、空白、回收率与计算边界必须预先锁定并披露。</p>
+          </article>
+          <article class="report-card">
+            <span class="report-number">结论 04</span>
+            <h3>因果与预测分开表述</h3>
+            <p>SEM/分层模型用于估计直接和间接效应；meta-analysis 负责跨环境综合；随机森林/SHAP 只作预测重要性和阈值发现。</p>
+          </article>
+        </div>
+
+        <div class="qc-layout">
+          <article class="qc-panel">
+            <div class="panel-heading">
+              <div><span>质量检查清单</span><small>建议行动阈值，可按实验室验证范围预先修订</small></div>
+            </div>
+            <div class="qc-list">
+              <label><input type="checkbox"><span><strong>来源闭合</strong><small>每条数字都能追溯到证据 ID，且 DOI/全文已核验</small></span></label>
+              <label><input type="checkbox"><span><strong>单位与分母</strong><small>百分比、浓度、库存、通量分栏展示，不混算平均</small></span></label>
+              <label><input type="checkbox"><span><strong>方法锁定</strong><small>CBD、干燥、空白、回收率和 Fe-OC 边界预先记录</small></span></label>
+              <label><input type="checkbox"><span><strong>质量平衡</strong><small>¹³C 输入、库内回收、呼吸与淋溶并列，保留未解释残差</small></span></label>
+              <label><input type="checkbox"><span><strong>分析重复</strong><small>RSD &gt;10% 触发复核；提取相对差 &gt;15% 触发复核</small></span></label>
+              <label><input type="checkbox"><span><strong>缺失与区组</strong><small>按处理、时间、碳库报告缺失；模型纳入批次/区组随机效应</small></span></label>
+            </div>
+          </article>
+
+          <article class="limits-panel">
+            <span class="limits-label">必须保留的限制</span>
+            <ul>
+              <li><strong>没有随附实测原始数据。</strong>本报告的定量输出是证据汇总、设计评分与明确标注的情景模拟。</li>
+              <li><strong>文献值尚未外部核验。</strong>7 个基准来自附件转述；正式引用或投稿前需补全 DOI、作者、单位和分母。</li>
+              <li><strong>附件没有给出目标期刊。</strong>因此不虚构“匹配期刊”；当前构建的是可支撑高机制要求论文的证据包。</li>
+              <li><strong>情景值不是预测。</strong>滑杆用于理解账本结构，不能用于估计真实系统会净增或净失多少碳。</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="action-banner">
+          <div>
+            <span class="section-kicker">下一步执行包</span>
+            <h3>先锁定分子、分母和时间边界，再启动预实验</h3>
+            <p>用默认 300 单元矩阵估算培养空间与分析通量；先以 2–3 个极端对比样品验证同位素、CBD 与铁形态流程，再决定是否扩展到 NanoSIMS/STXM。</p>
+          </div>
+          <div class="action-links">
+            <a class="button button-light" href="assets/results.json" download>下载分析结果 JSON</a>
+            <button class="button button-outline-light" type="button" id="printReport">打印 / 保存 PDF</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-grid">
+        <div>
+          <span class="footer-mark">Fe–OC</span>
+          <h3>AMF–Fe-OC 碳平衡实验室</h3>
+          <p>基于附件研究构想构建的可复现分析、交互可视化与实验设计报告。</p>
+        </div>
+        <div>
+          <strong>可复现入口</strong>
+          <a href="assets/results.json">计算结果 JSON</a>
+          <a href="assets/results.js">浏览器数据</a>
+        </div>
+        <div>
+          <strong>发布边界</strong>
+          <span>静态站点 · 无跟踪 · 无外部依赖</span>
+          <span>文献数字标记为待核验</span>
+        </div>
+      </div>
+      <div class="section-shell footer-bottom">
+        <span>分析生成时间：<time id="generatedAt">—</time></span>
+        <span>仅用于研究设计与教学讨论，不替代同行评议文献与实验室验证。</span>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="noscript">此页面的交互计算需要 JavaScript；核心报告文字仍可阅读，计算结果见 <a href="assets/results.json">results.json</a>。</div>
+    </noscript>
+
+    <script src="assets/results.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

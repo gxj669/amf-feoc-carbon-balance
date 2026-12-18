@@ -1,0 +1,8 @@
+interface:
+  display_name: "AMF–Fe-OC Carbon Balance"
+  short_description: "Analyze AMF–Fe-OC evidence and build a carbon-balance lab"
+  brand_color: "#D8643C"
+  default_prompt: "Use $amf-feoc-carbon-balance to turn my AMF and Fe-OC research brief into a tested analysis and interactive report."
+policy:
+  allow_implicit_invocation: true
+

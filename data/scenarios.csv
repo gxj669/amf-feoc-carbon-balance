@@ -1,0 +1,5 @@
+id,name,new_feoc,protected_maoc,priming_loss,reductive_release,leaching_loss,interpretation
+S01,"形成主导型",45,35,20,10,5,"新 Fe-OC 与矿物保护均较强，且损失受限；净平衡为正。"
+S02,"保护抵消型",20,50,15,25,8,"新 Fe-OC 较低，但非铁结合的矿物保护较强；总量仍可能净增加。"
+S03,"矿物增长但净损失型",30,10,35,20,8,"Fe-OC 可以增加，但激发效应、铁还原与淋溶叠加后净平衡为负。"
+

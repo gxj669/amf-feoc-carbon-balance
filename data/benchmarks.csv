@@ -1,0 +1,9 @@
+id,evidence_id,metric,value,uncertainty,unit,denominator,comparison_group,caveat,source_status
+B01,E02,"Change in total SOC under one AMF treatment",-13.8,,"%","Total SOC","Single AMF treatment vs comparator reported by the study","Study-specific result; do not generalize to all AMF systems.","unverified_in_source"
+B02,E03,"Hyphal-derived carbon recovered in soil",0.77,,"mg C g-1 soil","Dry soil","Hyphal carbon recovery in the experiment","Concentration, not an annual flux or total stock.","unverified_in_source"
+B03,E03,"Hyphal carbon entering occluded or mineral-associated pools",33,,"%","Recovered hyphal carbon (context inferred; verify full text)","Occluded + mineral-associated pools","Denominator requires full-text confirmation before external citation.","unverified_in_source"
+B04,E09,"Fe-OC share of total organic carbon",37.8,, "%","TOC","Forest-soil mean reported in the study","Protocol-specific operational Fe-OC and forest-soil sample.","unverified_in_source"
+B05,E12,"Global soil profiles synthesized",3395,,"profiles","Included global soil profiles","Global synthesis coverage","Sample size, not a response metric.","unverified_in_source"
+B06,E12,"Global surface OC-Fe stock",233,,"PgC","Global surface soil estimate","Surface OC-Fe stock","Stock estimate; do not compare numerically with concentrations.","unverified_in_source"
+B07,E12,"Global surface OC-Fe share of SOC",33,15,"%","Global surface SOC","Mean ± reported spread","The source reports 33±15%; do not combine with study-specific percentages.","unverified_in_source"
+
