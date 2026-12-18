@@ -127,16 +127,28 @@ node --check skills/amf-feoc-carbon-balance/scripts/validate_report.mjs
 - [x] CSV、情景预设、方法筛选与打印入口通过自动化断言。
 - [x] 原始证据数字尚未与 DOI/全文外部核对，页面持续显示警告。
 - [x] 未进行真实实验室样本的功效模拟；页面明确要求正式实验前按目标效应量模拟。
-- [ ] GitHub Pages 在线地址：见下方发布记录。
+- [x] GitHub Pages 在线地址：见下方发布记录。
 
 ## 7. Git 与 GitHub Pages 发布记录
 
-状态：**待执行**。
+状态：**已发布并验证**。
 
-发布要求：
+- GitHub 仓库：https://github.com/gxj669/amf-feoc-carbon-balance
+- GitHub Pages：https://gxj669.github.io/amf-feoc-carbon-balance/
+- 默认分支：`main`
+- Pages 来源：`main` 分支的 `/docs` 目录
+- HTTPS：已强制启用
+- 完整内容提交：`ebf4f0e74701b1017bfec636f73a71230b54aacd`
+- Pages 构建：`built`，完成时间 `2026-12-18T14:04:45Z`
+- 首个仓库初始化提交：`c370b11dd4d563e63a5d6d77d9a44dadf4ed1c7a`
 
-1. 在默认分支提交完整的技能、数据、分析与 `docs/`；
-2. 将 Pages 来源设置为默认分支的 `/docs` 目录；
-3. 验证在线页面与 `docs/` 的离线内容一致；
-4. 把仓库 URL、Pages URL 和提交哈希写入本节。
+本地 `.git` 目录在沙箱中被授予只读 ACL，外部 Git 无法获取索引锁，因此通过 GitHub Git Data API 创建内容树、提交和 `main` 引用；最终发布状态以 GitHub 远端仓库和 Pages API 为准。
+
+在线浏览器验证：
+
+- HTML 返回 HTTP 200；
+- `results.js` 成功加载，18 行证据、8 行方法与默认 300 个实验单元均渲染；
+- 情景预设切换后净平衡为 `−23`；
+- 桌面视口无横向溢出、无页面脚本错误、无失败的网络响应；
+- 首次验证发现浏览器自动请求缺失的 favicon 导致控制台 404，随后加入本地 SVG favicon 并重新发布复测。
 

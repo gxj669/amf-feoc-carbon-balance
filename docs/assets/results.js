@@ -1,6 +1,6 @@
 window.AMF_RESULTS = {
   "meta": {
-    "generated_at": "2026-12-18T13:44:59.747Z",
+    "generated_at": "2026-12-18T14:05:45.195Z",
     "title": "AMF–Fe-OC 碳平衡证据与实验设计分析",
     "data_dir": "data",
     "evidence_count": 18,

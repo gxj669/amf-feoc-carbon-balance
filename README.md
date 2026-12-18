@@ -62,3 +62,6 @@ node --check docs/assets/app.js
 
 GitHub Pages 发布目录为 `docs/`。仓库内的 `.nojekyll` 让静态资源跳过 Jekyll 处理。发布地址与提交信息记录在 `analysis/WORKFLOW_LOG.md`。
 
+- 在线页面：https://gxj669.github.io/amf-feoc-carbon-balance/
+- GitHub 仓库：https://github.com/gxj669/amf-feoc-carbon-balance
+
