@@ -139,7 +139,8 @@ node --check skills/amf-feoc-carbon-balance/scripts/validate_report.mjs
 - Pages 来源：`main` 分支的 `/docs` 目录
 - HTTPS：已强制启用
 - 完整内容提交：`ebf4f0e74701b1017bfec636f73a71230b54aacd`
-- Pages 构建：`built`，完成时间 `2026-12-18T14:04:45Z`
+- favicon 修复与部署记录提交：`eaf878e3f3ea60c94446ab07c5ca39e1ae4f0919`
+- Pages 构建：`built`，完成时间 `2026-12-18T14:06:22Z`
 - 首个仓库初始化提交：`c370b11dd4d563e63a5d6d77d9a44dadf4ed1c7a`
 
 本地 `.git` 目录在沙箱中被授予只读 ACL，外部 Git 无法获取索引锁，因此通过 GitHub Git Data API 创建内容树、提交和 `main` 引用；最终发布状态以 GitHub 远端仓库和 Pages API 为准。
@@ -149,6 +150,6 @@ node --check skills/amf-feoc-carbon-balance/scripts/validate_report.mjs
 - HTML 返回 HTTP 200；
 - `results.js` 成功加载，18 行证据、8 行方法与默认 300 个实验单元均渲染；
 - 情景预设切换后净平衡为 `−23`；
-- 桌面视口无横向溢出、无页面脚本错误、无失败的网络响应；
+- 桌面视口无横向溢出、无控制台错误、无页面脚本错误、无失败的网络响应；
 - 首次验证发现浏览器自动请求缺失的 favicon 导致控制台 404，随后加入本地 SVG favicon 并重新发布复测。
 
